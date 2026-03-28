@@ -17,7 +17,7 @@
    │  Stage 1 │   │   Stage 2    │  │   Stage 3    │              │  Stage 4   │
    │  Crawl   │   │   Clean      │  │   Render     │              │  Assemble  │
    │          │   │              │  │              │              │            │
-   │  curl    │──>│  html_cleaner│─>│  WeasyPrint  │──── PDFs ──>│  pdfunite  │
+   │  curl    │──>│  html_cleaner│─>│  WeasyPrint  │───── PDFs ──>│  pdfunite  │
    │  python3 │   │  .py         │  │  + print CSS │              │  + cover   │
    │  (links) │   │              │  │              │              │  + TOC     │
    └──────────┘   └──────────────┘  └──────────────┘              └─────┬──────┘
