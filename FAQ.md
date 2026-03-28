@@ -48,7 +48,7 @@ The crawler tracks visited URLs in an associative array and never visits the sam
 
 ### Why do some sites render cleanly while others have navigation artifacts?
 
-`webmanual` automatically strips overlay elements (hamburger menus, feedback buttons, cookie banners, fixed navbars) using a two-layer approach: HTML DOM stripping followed by a CSS safety net. The HTML cleaner analyzes each page's embedded CSS to detect `position: fixed/sticky` elements and also matches common overlay class-name patterns. Most documentation sites are handled automatically. If an overlay survives, see [Troubleshooting](Troubleshooting.md) for how to add site-specific rules.
+`webmanual` automatically strips overlay elements (hamburger menus, feedback buttons, cookie banners, fixed navbars) using a two-layer approach: HTML DOM stripping followed by a CSS safety net. The HTML cleaner analyzes each page's embedded CSS to detect `position: fixed/sticky` elements and also matches common overlay class-name patterns. Most documentation sites are handled automatically. If an overlay survives, see [Troubleshooting](https://github.com/soren42/Web-Manual-PDF-Converter/wiki/Troubleshooting) for how to add site-specific rules.
 
 ### What page size does it use?
 
