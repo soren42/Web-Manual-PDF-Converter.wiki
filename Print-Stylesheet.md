@@ -2,7 +2,7 @@
 
 `webmanual` uses a two-layer approach to remove UI chrome from rendered PDFs:
 
-1. **HTML cleaner** (primary) -- Strips overlay elements from the DOM before rendering. See [Architecture](Architecture.md) for details.
+1. **HTML cleaner** (primary) -- Strips overlay elements from the DOM before rendering. See [Architecture](https://github.com/soren42/Web-Manual-PDF-Converter/wiki/Architecture) for details.
 2. **Print stylesheet** (safety net) -- CSS rules that catch any patterns the HTML cleaner misses.
 
 This page documents the CSS safety-net layer.
