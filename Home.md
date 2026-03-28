@@ -4,8 +4,8 @@ Welcome to the `webmanual` wiki. This utility generates multi-page, searchable P
 
 ## Pages
 
-- **[Architecture]** -- How the script is structured, the processing pipeline, and design decisions.
-- **[Scope Detection](Scope-Detection.md)** -- How automatic scope detection works and how to override it.
+- **[Architecture](https://github.com/soren42/Web-Manual-PDF-Converter/wiki/Architecture.md)** -- How the script is structured, the processing pipeline, and design decisions.
+- **[Scope Detection](https://github.com/soren42/Web-Manual-PDF-Converter/wiki/Scope-Detection.md)** -- How automatic scope detection works and how to override it.
 - **[Print Stylesheet](Print-Stylesheet.md)** -- The CSS applied during PDF rendering and how to customize it.
 - **[Troubleshooting](Troubleshooting.md)** -- Common issues and their solutions.
 - **[FAQ](FAQ.md)** -- Frequently asked questions.
