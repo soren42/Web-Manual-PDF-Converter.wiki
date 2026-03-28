@@ -75,7 +75,7 @@ Any element matching Phase 1 or Phase 2 -- along with all of its children -- is 
 Each cleaned HTML file is rendered to an individual PDF by **WeasyPrint**. The renderer:
 - Reads the local cleaned HTML file (not the remote URL).
 - Uses `-u <base_url>` so WeasyPrint resolves relative resources against the original URL.
-- Applies a print stylesheet (see [Print Stylesheet](Print-Stylesheet.md)) as a CSS safety net for any overlay patterns not caught by the HTML cleaner.
+- Applies a print stylesheet (see [Print Stylesheet](https://github.com/soren42/Web-Manual-PDF-Converter/wiki/Print-Stylesheet)) as a CSS safety net for any overlay patterns not caught by the HTML cleaner.
 - Uses Letter page size with 1.5cm margins.
 
 ### Stage 4: Assemble
